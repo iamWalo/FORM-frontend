@@ -33,7 +33,7 @@ export default function Home() {
 
     try {
       // Send POST request to backend API
-      const res = await fetch("http://localhost:5000/api/leads", {
+      const res = await fetch("https://mern-form-backend-production.up.railway.app/api/leads", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",
@@ -153,7 +153,7 @@ export default function Home() {
             <p className="text-xs text-muted-foreground text-center">
               <span className="font-medium">Endpoint:</span>{" "}
               <code className="bg-muted px-1 py-0.5 rounded text-xs">
-                POST http://localhost:5000/api/leads
+                POST https://mern-form-backend-production.up.railway.app/api/leads
               </code>
             </p>
           </div>
